@@ -4,7 +4,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Saranya B | Portfolio</title>
+
+<title>Saranya B | My Portfolio</title>
 
 <style>
 * {
@@ -16,14 +17,15 @@
 
 body {
     font-family: Arial, sans-serif;
-    background: #f7f5ff;
-    color: #29243a;
+    background: #f8f6ff;
+    color: #302641;
+    line-height: 1.7;
 }
 
 header {
     background: #38245f;
     color: white;
-    padding: 20px 8%;
+    padding: 20px 7%;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -31,53 +33,55 @@ header {
 }
 
 header h2 {
-    color: #e4caff;
+    color: #e6d3ff;
 }
 
 nav a {
     color: white;
     text-decoration: none;
-    margin: 10px;
+    margin: 8px;
     font-size: 14px;
 }
 
+nav a:hover {
+    color: #d6b8ff;
+}
+
 .hero {
-    min-height: 380px;
+    min-height: 400px;
+    background: linear-gradient(135deg,#e9ddff,#cdb5f5);
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
     text-align: center;
     padding: 50px 20px;
-    background: linear-gradient(135deg,#eee5ff,#d9c7ff);
 }
 
 .hero h1 {
-    font-size: 45px;
     color: #38245f;
+    font-size: 45px;
     margin: 15px;
 }
 
 .hero p {
     font-size: 18px;
-    margin: 10px;
 }
 
 .btn {
-    display: inline-block;
-    background: #6d45a5;
+    background: #68439c;
     color: white;
-    padding: 12px 25px;
-    margin-top: 20px;
-    border-radius: 25px;
     text-decoration: none;
+    padding: 12px 28px;
+    border-radius: 25px;
+    margin-top: 20px;
 }
 
 section {
-    padding: 55px 10%;
+    padding: 60px 10%;
 }
 
-h2.title {
+.title {
     text-align: center;
     color: #563583;
     font-size: 30px;
@@ -88,13 +92,47 @@ h2.title {
     background: white;
     padding: 25px;
     margin: 15px 0;
-    border-radius: 12px;
-    box-shadow: 0 3px 12px #ddd;
-    line-height: 1.8;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px #e3dcef;
 }
 
 .card h3 {
     color: #68469b;
+    margin-bottom: 10px;
+}
+
+.certificate-container {
+    display: grid;
+    grid-template-columns:
+    repeat(auto-fit,minmax(230px,1fr));
+    gap: 22px;
+}
+
+.certificate-card {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 4px 15px #e3dcef;
+    transition: 0.3s;
+}
+
+.certificate-card:hover {
+    transform: translateY(-5px);
+}
+
+.certificate-card h3 {
+    color: #563583;
+    margin-bottom: 10px;
+}
+
+.certificate-card img {
+    width: 100%;
+    height: 170px;
+    object-fit: contain;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    margin-top: 12px;
 }
 
 .skills {
@@ -105,10 +143,10 @@ h2.title {
 }
 
 .skill {
-    background: #e8dcff;
+    background: #e7dcfa;
     color: #51327f;
     padding: 15px 25px;
-    border-radius: 10px;
+    border-radius: 12px;
     font-weight: bold;
 }
 
@@ -116,7 +154,7 @@ footer {
     background: #38245f;
     color: white;
     text-align: center;
-    padding: 25px;
+    padding: 30px;
 }
 
 @media(max-width:600px) {
@@ -129,8 +167,8 @@ footer {
         font-size: 32px;
     }
 
-    nav a {
-        display: inline-block;
+    section {
+        padding: 40px 6%;
     }
 }
 </style>
@@ -140,9 +178,11 @@ footer {
 
 <header>
     <h2>SARANYA B</h2>
+
     <nav>
         <a href="#about">About</a>
         <a href="#education">Education</a>
+        <a href="#activities">Activities</a>
         <a href="#projects">Projects</a>
         <a href="#certificates">Certificates</a>
         <a href="#skills">Skills</a>
@@ -151,21 +191,28 @@ footer {
 
 <div class="hero">
     <h1>Hello, I'm Saranya B</h1>
-    <p>Engineering Student | Creative Thinker | Learner</p>
+
+    <p>Engineering Student | Creative Thinker</p>
+
     <p>Roll Number: 26CH042</p>
-    <a href="#about" class="btn">Explore My Portfolio</a>
+
+    <a href="#about" class="btn">
+        Explore My Portfolio
+    </a>
 </div>
 
 <section id="about">
     <h2 class="title">About Me</h2>
+
     <div class="card">
         <p>
-        I am Saranya B, an enthusiastic engineering student
-        interested in learning new technologies, innovation
-        and creative projects. I enjoy participating in
-        technical events, developing new ideas and improving
-        my knowledge through certifications and activities.
+        I am Saranya B, an enthusiastic engineering
+        student interested in innovation, technology
+        and creative learning. I enjoy participating
+        in events, developing new ideas and improving
+        my knowledge through certifications and projects.
         </p>
+
         <p><b>Name:</b> Saranya B</p>
         <p><b>Roll Number:</b> 26CH042</p>
     </div>
@@ -175,19 +222,20 @@ footer {
     <h2 class="title">Education</h2>
 
     <div class="card">
-        <h3>Higher Secondary Education (12th)</h3>
+        <h3>10th Standard</h3>
         <p>Percentage: 87%</p>
     </div>
 
     <div class="card">
-        <h3>Secondary Education (10th)</h3>
+        <h3>12th Standard</h3>
         <p>Percentage: 87%</p>
     </div>
 
     <div class="card">
-        <h3>Engineering Education</h3>
+        <h3>Engineering</h3>
         <p>KPR Institute of Engineering and Technology</p>
         <p>Roll Number: 26CH042</p>
+        <p>Department: Chemical Engineering</p>
     </div>
 </section>
 
@@ -196,14 +244,19 @@ footer {
 
     <div class="card">
         <h3>Youth Parliament</h3>
-        <p>Participated in Youth Parliament and gained
-        knowledge about communication and public speaking.</p>
+        <p>
+        Participated in Youth Parliament and gained
+        experience in communication, public speaking
+        and understanding social issues.
+        </p>
     </div>
 
     <div class="card">
         <h3>Fusion Hackathon</h3>
-        <p>Participated in Fusion Hackathon and explored
-        innovative ideas and teamwork.</p>
+        <p>
+        Participated in Fusion Hackathon and explored
+        innovative ideas, teamwork and problem solving.
+        </p>
     </div>
 </section>
 
@@ -212,41 +265,79 @@ footer {
 
     <div class="card">
         <h3>Waste to Wealth Project</h3>
-        <p><b>Project:</b> Waste Cooking Oil to Soap Product</p>
+
+        <p><b>Project:</b>
+        Soap Production from Waste Cooking Oil</p>
+
         <p>
-        Developed a project idea to convert waste cooking oil
-        into a useful soap product. This project focuses on
-        waste management, recycling and sustainable practices.
+        Developed a useful soap product using waste
+        cooking oil. This project focuses on recycling,
+        waste management and sustainable practices.
         </p>
     </div>
 </section>
 
 <section id="certificates">
-    <h2 class="title">My Certifications</h2>
+    <h2 class="title">My Certificates & Achievements</h2>
 
-    <div class="card">
-        <h3>IGEN Certificates</h3>
-        <p>Completed 2 certificates from IGEN.</p>
-    </div>
+    <div class="certificate-container">
 
-    <div class="card">
-        <h3>IBM Certificate</h3>
-        <p>Successfully completed an IBM certification.</p>
-    </div>
+        <div class="certificate-card">
+            <h3>Swadeshi Certificate</h3>
+            <p>Swadeshi Certification</p>
+            <img src="certificates/swadeshi.jpg"
+            alt="Swadeshi Certificate">
+        </div>
 
-    <div class="card">
-        <h3>Google Certificate</h3>
-        <p>Successfully completed a Google certification.</p>
-    </div>
+        <div class="certificate-card">
+            <h3>Google Certificate</h3>
+            <p>Google Certification</p>
+            <img src="certificates/google.jpg"
+            alt="Google Certificate">
+        </div>
 
-    <div class="card">
-        <h3>AWS Certificate</h3>
-        <p>Successfully completed an AWS certification.</p>
-    </div>
+        <div class="certificate-card">
+            <h3>AWS Cloud Practitioner</h3>
+            <p>Amazon Web Services</p>
+            <img src="certificates/aws.jpg"
+            alt="AWS Certificate">
+        </div>
 
-    <div class="card">
-        <h3>Swadeshi Certificate</h3>
-        <p>Successfully completed a Swadeshi certification.</p>
+        <div class="certificate-card">
+            <h3>CPR Certificate</h3>
+            <p>CPR Certification</p>
+            <img src="certificates/cpr.jpg"
+            alt="CPR Certificate">
+        </div>
+
+        <div class="certificate-card">
+            <h3>Fusion Certificate</h3>
+            <p>Fusion Hackathon</p>
+            <img src="certificates/fusion.jpg"
+            alt="Fusion Certificate">
+        </div>
+
+        <div class="certificate-card">
+            <h3>IGEN 1 - LED</h3>
+            <p>IGEN Certificate</p>
+            <img src="certificates/igen1.jpg"
+            alt="IGEN 1 Certificate">
+        </div>
+
+        <div class="certificate-card">
+            <h3>IGEN 2</h3>
+            <p>IGEN Certificate</p>
+            <img src="certificates/igen2.jpg"
+            alt="IGEN 2 Certificate">
+        </div>
+
+        <div class="certificate-card">
+            <h3>Youth Parliament Certificate</h3>
+            <p>Participation Certificate</p>
+            <img src="certificates/youth-parliament.jpg"
+            alt="Youth Parliament Certificate">
+        </div>
+
     </div>
 </section>
 
